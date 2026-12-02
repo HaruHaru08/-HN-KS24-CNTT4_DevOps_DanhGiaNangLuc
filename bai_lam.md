@@ -7,8 +7,8 @@ Repository:https://github.com/HaruHaru08/-HN-KS24-CNTT4_DevOps_DanhGiaNangLuc.gi
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
-- [x] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
-- [ ] 4.2.1 Dockerfile  - [ ] 4.2.2 docker-compose  - [ ] 4.2.3 CI
+- [x] 4.1.1 Git  - [x] 4.1.2 Nginx  - [x] 4.1.3 PostgreSQL
+- [x] 4.2.1 Dockerfile  - [x] 4.2.2 docker-compose  - [ ] 4.2.3 CI
 
 ## Pha 2 (được dùng AI)
 
@@ -25,4 +25,4 @@ Repository:https://github.com/HaruHaru08/-HN-KS24-CNTT4_DevOps_DanhGiaNangLuc.gi
 
 | # | Bạn hỏi AI điều gì | AI gợi ý gì | Bạn giữ / sửa / bỏ, vì sao |
 |---|---|---|---|
-| 1 |  |  |  |
+| 1 |Cách làm phần 1  |Gợi ý các câu lệnh   |Làm theo các câu lệnh AI cho  |
