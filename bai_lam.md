@@ -1,13 +1,13 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
-Repository:
+Họ tên:Đỗ Đức Cương
+Mã sinh viên:PTIT-HN-044
+Lớp:HN-K24_CNTT4
+Repository:https://github.com/HaruHaru08/-HN-KS24-CNTT4_DevOps_DanhGiaNangLuc.git
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
-- [ ] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
+- [x] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
 - [ ] 4.2.1 Dockerfile  - [ ] 4.2.2 docker-compose  - [ ] 4.2.3 CI
 
 ## Pha 2 (được dùng AI)
